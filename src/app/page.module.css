@@ -1,0 +1,274 @@
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 800px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--primary);
+}
+
+.heroContent {
+  position: relative;
+  text-align: center;
+  z-index: 10;
+  max-width: 900px;
+  padding: 0 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.heroSubtitle {
+  margin-top: 1.5rem;
+  margin-bottom: 3rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.heroActions {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+/* Features Section */
+.features {
+  background: linear-gradient(180deg, var(--primary) 0%, var(--primary-light) 100%);
+  position: relative;
+}
+
+.featuresGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  margin-top: 5rem;
+}
+
+.featureCard {
+  padding: 3.5rem 2.5rem;
+  border-radius: 24px;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  position: relative;
+  overflow: hidden;
+}
+
+.featureCard::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: radial-gradient(circle at top right, rgba(37, 99, 235, 0.05), transparent 60%);
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.featureCard:hover::before {
+  opacity: 1;
+}
+
+.featureCard:hover {
+  transform: translateY(-8px);
+  border-color: rgba(37, 99, 235, 0.2);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.featureIconWrapper {
+  width: 64px;
+  height: 64px;
+  border-radius: 16px;
+  background: rgba(37, 99, 235, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 2rem;
+  color: var(--secondary);
+}
+
+.featureTitle {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  font-family: var(--font-serif);
+  color: var(--accent);
+}
+
+.featureText {
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+/* Destinations Section */
+.destinations {
+  background-color: var(--primary-light);
+  padding: 8rem 0;
+}
+
+.destScrollWrapper {
+  display: flex;
+  gap: 2rem;
+  margin-top: 4rem;
+  overflow-x: auto;
+  padding-bottom: 2rem;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
+.destScrollWrapper::-webkit-scrollbar {
+  display: none;
+}
+
+.destCard {
+  flex: 0 0 clamp(300px, 70vw, 450px);
+  scroll-snap-align: start;
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  cursor: pointer;
+  height: 500px;
+  border: 1px solid var(--secondary);
+}
+
+.destImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1.2s cubic-bezier(0.25, 1, 0.5, 1);
+  filter: brightness(0.7);
+}
+
+.destCard:hover .destImage {
+  transform: scale(1.05);
+  filter: brightness(0.9);
+}
+
+.destOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 3rem 2.5rem;
+  background: linear-gradient(to top, rgba(10, 10, 10, 0.9) 0%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+}
+
+.destTitle {
+  color: #fff;
+  font-size: 2.2rem;
+  margin-bottom: 0.5rem;
+  font-family: var(--font-serif);
+}
+
+.destSubtitle {
+  color: var(--secondary);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+/* Call to Action */
+.cta {
+  padding: 8rem 0;
+  position: relative;
+  overflow: hidden;
+  text-align: center;
+  background: radial-gradient(circle at center, #1a1a1a 0%, var(--primary) 100%);
+}
+
+.cta::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.3), transparent);
+}
+
+.ctaTitle {
+  margin-bottom: 1.5rem;
+}
+
+.ctaText {
+  margin: 0 auto 3rem;
+}
+
+@media (max-width: 1024px) {
+  .featuresGrid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  .heroContent {
+    padding: 0 1.2rem;
+  }
+
+  .heroSubtitle {
+    font-size: 1rem;
+    margin-bottom: 2rem;
+  }
+
+  .heroActions {
+    flex-direction: column;
+    width: 100%;
+    gap: 1rem;
+  }
+
+  .featuresGrid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 3rem;
+  }
+
+  .featureCard {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .destinations {
+    padding: 4rem 0;
+  }
+
+  .destCard {
+    flex: 0 0 85vw;
+    height: 380px;
+  }
+
+  .destTitle {
+    font-size: 1.6rem;
+  }
+
+  .destOverlay {
+    padding: 2rem 1.5rem;
+  }
+
+  .cta {
+    padding: 4rem 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    min-height: 100vh;
+    min-height: 100dvh;
+  }
+
+  .destCard {
+    flex: 0 0 90vw;
+    height: 320px;
+  }
+}

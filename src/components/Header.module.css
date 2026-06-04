@@ -1,0 +1,251 @@
+/* ── Header bar ── */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  padding: 1rem 0;
+  transition: all 0.3s ease;
+  background:
+    radial-gradient(ellipse 60% 120% at 50% 100%, rgba(37, 99, 235, 0.08) 0%, transparent 70%),
+    linear-gradient(180deg, rgba(10, 10, 10, 0.92) 0%, rgba(10, 10, 10, 0.85) 100%);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(37, 99, 235, 0.08);
+}
+
+.header.scrolled {
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+}
+
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-decoration: none;
+  line-height: 1;
+  gap: 0;
+}
+
+.logoPrimary {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.logoAccent {
+  display: block;
+  width: 28px;
+  height: 2px;
+  background: var(--secondary);
+  margin: 5px auto;
+  border-radius: 2px;
+}
+
+.logoSub {
+  font-family: var(--font-sans);
+  font-size: 0.6rem;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.55);
+  letter-spacing: 0.35em;
+  text-transform: uppercase;
+}
+
+.logoEst {
+  font-family: var(--font-serif);
+  font-size: 0.5rem;
+  font-style: italic;
+  font-weight: 400;
+  color: rgba(255, 255, 255, 0.35);
+  letter-spacing: 0.2em;
+  margin-top: 2px;
+}
+
+.header.scrolled .logoPrimary {
+  color: #fff;
+}
+
+/* ── Desktop menu ── */
+.menu {
+  display: flex;
+  gap: 2.5rem;
+  list-style: none;
+  align-items: center;
+}
+
+.link {
+  color: #fff;
+  font-weight: 400;
+  font-size: 1.05rem;
+  position: relative;
+  letter-spacing: 0.05em;
+}
+
+.header.scrolled .link {
+  color: var(--text-main);
+}
+
+.link::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 0%;
+  height: 1px;
+  background-color: var(--secondary);
+  transition: width 0.3s ease;
+}
+
+.link:hover::after, .active::after {
+  width: 100%;
+}
+
+.contactBtn {
+  margin-left: 1rem;
+}
+
+/* ── Hamburger button (hidden on desktop) ── */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 5px;
+  width: 40px;
+  height: 40px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px;
+  z-index: 1100;
+}
+
+.hamburgerLine {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background-color: #fff;
+  border-radius: 2px;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+/* Animate hamburger into X when open */
+.hamburgerOpen .hamburgerLine:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.hamburgerOpen .hamburgerLine:nth-child(2) {
+  opacity: 0;
+}
+
+.hamburgerOpen .hamburgerLine:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* ── Mobile overlay (hidden on desktop) ── */
+.mobileOverlay {
+  display: none;
+}
+
+.mobileMenu {
+  list-style: none;
+}
+
+.mobileLink {
+  color: #fff;
+  font-family: var(--font-serif);
+  font-size: 1.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.mobileLink:hover,
+.mobileLink.active {
+  color: var(--secondary);
+}
+
+.mobileContactBtn {
+  margin-top: 1rem;
+}
+
+/* ── Mobile breakpoint ── */
+@media (max-width: 768px) {
+  .logoPrimary {
+    font-size: 1.15rem;
+    letter-spacing: 0.18em;
+  }
+
+  .logoAccent {
+    width: 20px;
+    margin: 3px auto;
+  }
+
+  .logoSub {
+    font-size: 0.48rem;
+    letter-spacing: 0.3em;
+  }
+
+  .logoEst {
+    font-size: 0.4rem;
+    letter-spacing: 0.15em;
+  }
+
+  /* Hide desktop menu, show hamburger */
+  .menu {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  /* Full-screen mobile overlay */
+  .mobileOverlay {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    background: rgba(10, 10, 10, 0.97);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    z-index: 1050;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    /* Slide-in transition */
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-20px);
+    transition: opacity 0.35s ease, transform 0.35s ease;
+  }
+
+  .mobileOverlayOpen {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+  }
+
+  .mobileMenu {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2.5rem;
+    text-align: center;
+  }
+}
