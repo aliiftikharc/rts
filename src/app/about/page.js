@@ -27,10 +27,10 @@ export default function About() {
 
   return (
     <>
-      <div style={{ paddingTop: '150px', backgroundColor: 'var(--primary)', color: '#fff', paddingBottom: '4rem', textAlign: 'center' }}>
+      <div style={{ paddingTop: '150px', backgroundColor: 'var(--primary)', paddingBottom: '4rem', textAlign: 'center' }}>
         <div className="container">
-          <h1 className="heading-lg animate-fade-in-up" style={{ color: '#fff', marginBottom: '1rem' }}>About Royal Travel Services</h1>
-          <p className="animate-fade-in-up delay-100" style={{ maxWidth: '600px', margin: '0 auto', fontSize: '1.2rem', color: 'rgba(255,255,255,0.8)' }}>
+          <h1 className="heading-lg animate-fade-in-up" style={{ marginBottom: '1rem' }}>About Royal Travel Services</h1>
+          <p className="animate-fade-in-up delay-100 text-lead" style={{ maxWidth: '600px', margin: '0 auto', fontSize: '1.2rem' }}>
             Elevating the standard of luxury travel since 1967.
           </p>
         </div>
@@ -89,10 +89,10 @@ export default function About() {
         </div>
       </section>
 
-      <section className="section" style={{ backgroundColor: 'var(--primary)', color: '#fff', textAlign: 'center' }}>
+      <section className="section" style={{ background: 'radial-gradient(circle at center, #e8f0fe 0%, var(--primary) 100%)', textAlign: 'center' }}>
         <div className="container text-center">
-          <h2 className="heading-lg" style={{ color: '#fff' }}>Meet Our Experts</h2>
-          <p className="text-lead mx-auto" style={{ margin: '0 auto 4rem', color: 'rgba(255,255,255,0.8)' }}>
+          <h2 className="heading-lg">Meet Our Experts</h2>
+          <p className="text-lead mx-auto" style={{ margin: '0 auto 4rem' }}>
             Our team of seasoned travel designers brings decades of combined experience and firsthand knowledge of the world's finest destinations.
           </p>
           <Link href="/contact" className="btn btn-primary">

@@ -41,11 +41,11 @@ export default function ContactMethodDropdown() {
           width: '100%',
           padding: '1rem',
           borderRadius: '12px',
-          background: 'rgba(255,255,255,0.05)',
+          background: '#fff',
           border: open
             ? '1px solid var(--secondary)'
-            : '1px solid rgba(255,255,255,0.1)',
-          color: selected ? '#fff' : 'rgba(255,255,255,0.45)',
+            : '1px solid var(--border-light)',
+          color: selected ? 'var(--text-main)' : 'var(--text-muted)',
           fontFamily: 'inherit',
           fontSize: 'inherit',
           textAlign: 'left',
@@ -90,11 +90,11 @@ export default function ContactMethodDropdown() {
           left: 0,
           width: '100%',
           borderRadius: '12px',
-          background: 'rgba(18, 18, 18, 0.98)',
+          background: 'rgba(255, 255, 255, 0.98)',
           backdropFilter: 'blur(20px)',
           WebkitBackdropFilter: 'blur(20px)',
-          border: '1px solid rgba(255,255,255,0.12)',
-          boxShadow: '0 12px 40px rgba(0,0,0,0.6)',
+          border: '1px solid var(--border-light)',
+          boxShadow: '0 12px 40px rgba(37, 99, 235, 0.12)',
           overflow: 'hidden',
           zIndex: 50,
           opacity: open ? 1 : 0,
@@ -120,7 +120,7 @@ export default function ContactMethodDropdown() {
                   ? 'rgba(37, 99, 235, 0.15)'
                   : 'transparent',
                 border: 'none',
-                color: isActive ? 'var(--secondary)' : '#fff',
+                color: isActive ? 'var(--secondary)' : 'var(--text-main)',
                 fontFamily: 'inherit',
                 fontSize: 'inherit',
                 textAlign: 'left',
@@ -131,7 +131,7 @@ export default function ContactMethodDropdown() {
                 transition: 'background 0.15s ease',
               }}
               onMouseEnter={(e) => {
-                if (!isActive) e.currentTarget.style.background = 'rgba(255,255,255,0.06)';
+                if (!isActive) e.currentTarget.style.background = 'rgba(37, 99, 235, 0.06)';
               }}
               onMouseLeave={(e) => {
                 e.currentTarget.style.background = isActive

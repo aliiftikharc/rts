@@ -8,10 +8,10 @@ export const metadata = {
 export default function Contact() {
   return (
     <>
-      <div style={{ paddingTop: '150px', backgroundColor: 'var(--primary)', color: '#fff', paddingBottom: '4rem', textAlign: 'center' }}>
+      <div style={{ paddingTop: '150px', backgroundColor: 'var(--primary)', paddingBottom: '4rem', textAlign: 'center' }}>
         <div className="container">
-          <h1 className="heading-xl animate-fade-in-up" style={{ color: '#fff' }}>Contact Us</h1>
-          <p className="animate-fade-in-up delay-100" style={{ maxWidth: '600px', margin: '0 auto', fontSize: '1.2rem', color: 'rgba(255,255,255,0.8)' }}>
+          <h1 className="heading-xl animate-fade-in-up">Contact Us</h1>
+          <p className="animate-fade-in-up delay-100 text-lead" style={{ maxWidth: '600px', margin: '0 auto', fontSize: '1.2rem' }}>
             Your extraordinary journey begins with a simple conversation. Reach out to our travel designers today.
           </p>
         </div>
@@ -59,19 +59,19 @@ export default function Contact() {
               <div className="contact-form-grid">
                 <div>
                   <label htmlFor="name" style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Full Name</label>
-                  <input type="text" id="name" name="name" required style={{ width: '100%', padding: '1rem', borderRadius: '12px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', color: '#fff', outline: 'none', fontFamily: 'inherit' }} placeholder="John Doe" />
+                  <input type="text" id="name" name="name" required style={{ width: '100%', padding: '1rem', borderRadius: '12px', background: '#fff', border: '1px solid var(--border-light)', color: 'var(--text-main)', outline: 'none', fontFamily: 'inherit' }} placeholder="John Doe" />
                 </div>
 
                 <div>
                   <label htmlFor="email" style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Email Address</label>
-                  <input type="email" id="email" name="email" required style={{ width: '100%', padding: '1rem', borderRadius: '12px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', color: '#fff', outline: 'none', fontFamily: 'inherit' }} placeholder="john@example.com" />
+                  <input type="email" id="email" name="email" required style={{ width: '100%', padding: '1rem', borderRadius: '12px', background: '#fff', border: '1px solid var(--border-light)', color: 'var(--text-main)', outline: 'none', fontFamily: 'inherit' }} placeholder="john@example.com" />
                 </div>
               </div>
 
               <div className="contact-form-grid">
                 <div>
                   <label htmlFor="phone" style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Phone Number</label>
-                  <input type="tel" id="phone" name="phone" required style={{ width: '100%', padding: '1rem', borderRadius: '12px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', color: '#fff', outline: 'none', fontFamily: 'inherit' }} placeholder="+92 300 1234567" />
+                  <input type="tel" id="phone" name="phone" required style={{ width: '100%', padding: '1rem', borderRadius: '12px', background: '#fff', border: '1px solid var(--border-light)', color: 'var(--text-main)', outline: 'none', fontFamily: 'inherit' }} placeholder="+92 300 1234567" />
                 </div>
 
                 <div>
@@ -82,12 +82,12 @@ export default function Contact() {
 
               <div style={{ marginBottom: '1.5rem' }}>
                 <label htmlFor="destination" style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Destination of Interest</label>
-                <input type="text" id="destination" name="destination" required style={{ width: '100%', padding: '1rem', borderRadius: '12px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', color: '#fff', outline: 'none', fontFamily: 'inherit' }} placeholder="e.g., Amalfi Coast, Maldives" />
+                <input type="text" id="destination" name="destination" required style={{ width: '100%', padding: '1rem', borderRadius: '12px', background: '#fff', border: '1px solid var(--border-light)', color: 'var(--text-main)', outline: 'none', fontFamily: 'inherit' }} placeholder="e.g., Amalfi Coast, Maldives" />
               </div>
 
               <div style={{ marginBottom: '2.5rem' }}>
                 <label htmlFor="message" style={{ display: 'block', marginBottom: '0.5rem', fontWeight: '500', color: 'var(--text-main)' }}>Message</label>
-                <textarea id="message" name="message" required rows="5" style={{ width: '100%', padding: '1rem', borderRadius: '12px', background: 'rgba(255,255,255,0.05)', border: '1px solid rgba(255,255,255,0.1)', color: '#fff', outline: 'none', fontFamily: 'inherit', resize: 'vertical' }} placeholder="Tell us about your ideal journey..."></textarea>
+                <textarea id="message" name="message" required rows="5" style={{ width: '100%', padding: '1rem', borderRadius: '12px', background: '#fff', border: '1px solid var(--border-light)', color: 'var(--text-main)', outline: 'none', fontFamily: 'inherit', resize: 'vertical' }} placeholder="Tell us about your ideal journey..."></textarea>
               </div>
 
               <button type="submit" className="btn btn-primary w-full" style={{ width: '100%' }}>Submit Inquiry</button>

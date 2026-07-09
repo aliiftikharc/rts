@@ -1,10 +1,10 @@
 .footer {
   background:
-    radial-gradient(ellipse 70% 80% at 50% 0%, rgba(37, 99, 235, 0.07) 0%, transparent 65%),
-    linear-gradient(180deg, rgba(12, 12, 12, 1) 0%, var(--primary) 100%);
-  color: #fff;
+    radial-gradient(ellipse 70% 80% at 50% 0%, rgba(37, 99, 235, 0.06) 0%, transparent 65%),
+    linear-gradient(180deg, var(--primary-light) 0%, var(--primary) 100%);
+  color: var(--text-main);
   padding: 6rem 0 2rem;
-  border-top: 1px solid rgba(37, 99, 235, 0.1);
+  border-top: 1px solid var(--border-light);
 }
 
 .grid {
@@ -22,7 +22,7 @@
   font-family: var(--font-serif);
   font-size: 1.6rem;
   font-weight: 500;
-  color: #fff;
+  color: var(--secondary-dark);
   margin-bottom: 1rem;
   display: inline-block;
   letter-spacing: 0.08em;
@@ -51,19 +51,19 @@
 }
 
 .links a {
-  color: #a0aab2;
+  color: var(--text-muted);
   transition: color 0.3s ease;
 }
 
 .links a:hover {
-  color: #fff;
+  color: var(--secondary);
 }
 
 .bottom {
   text-align: center;
   padding-top: 2rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.1);
-  color: #a0aab2;
+  border-top: 1px solid var(--border-light);
+  color: var(--text-muted);
   font-size: 0.9rem;
 }
 

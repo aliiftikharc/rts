@@ -37,10 +37,10 @@ export default function Services() {
 
   return (
     <>
-      <div style={{ paddingTop: '150px', backgroundColor: 'var(--primary)', color: '#fff', paddingBottom: '4rem', textAlign: 'center' }}>
+      <div style={{ paddingTop: '150px', backgroundColor: 'var(--primary)', paddingBottom: '4rem', textAlign: 'center' }}>
         <div className="container">
-          <h1 className="heading-xl animate-fade-in-up" style={{ color: '#fff' }}>Our Services</h1>
-          <p className="animate-fade-in-up delay-100" style={{ maxWidth: '600px', margin: '0 auto', fontSize: '1.2rem', color: 'rgba(255,255,255,0.8)' }}>
+          <h1 className="heading-xl animate-fade-in-up">Our Services</h1>
+          <p className="animate-fade-in-up delay-100 text-lead" style={{ maxWidth: '600px', margin: '0 auto', fontSize: '1.2rem' }}>
             Comprehensive travel management tailored to your exact needs.
           </p>
         </div>
@@ -90,10 +90,10 @@ export default function Services() {
         </div>
       </section>
 
-      <section className="section" style={{ backgroundColor: 'var(--primary)', color: '#fff', textAlign: 'center' }}>
+      <section className="section" style={{ background: 'radial-gradient(circle at center, #e8f0fe 0%, var(--primary) 100%)', textAlign: 'center' }}>
         <div className="container">
-          <h2 className="heading-lg" style={{ color: '#fff' }}>Looking for something specific?</h2>
-          <p style={{ maxWidth: '600px', margin: '0 auto 2.5rem', fontSize: '1.2rem', color: 'rgba(255,255,255,0.8)' }}>
+          <h2 className="heading-lg">Looking for something specific?</h2>
+          <p className="text-lead" style={{ maxWidth: '600px', margin: '0 auto 2.5rem', fontSize: '1.2rem' }}>
             Our capabilities extend far beyond what is listed here. If you can dream it, our team can arrange it.
           </p>
           <Link href="/contact" className="btn btn-primary">

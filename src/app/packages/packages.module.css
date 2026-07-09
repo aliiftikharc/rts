@@ -1,20 +1,20 @@
 .pageHero {
   padding-top: 150px;
   background-color: var(--primary);
-  color: #fff;
+  color: var(--text-main);
   padding-bottom: 4rem;
   text-align: center;
 }
 
 .pageHeroTitle {
-  color: #fff;
+  color: var(--accent);
 }
 
 .pageHeroText {
   max-width: 600px;
   margin: 0 auto;
   font-size: 1.2rem;
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--text-muted);
 }
 
 .divider {
@@ -49,7 +49,7 @@
 
 .categoryCard:hover {
   transform: translateY(-8px);
-  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+  box-shadow: 0 20px 40px rgba(37, 99, 235, 0.15);
 }
 
 .categoryImage {
@@ -69,7 +69,7 @@
   left: 0;
   width: 100%;
   padding: 2.5rem 2rem;
-  background: linear-gradient(to top, rgba(10, 10, 10, 0.95) 0%, transparent 100%);
+  background: linear-gradient(to top, rgba(30, 58, 138, 0.9) 0%, transparent 100%);
   display: flex;
   flex-direction: column;
   gap: 0.75rem;
@@ -170,7 +170,7 @@
   color: var(--text-muted);
   font-size: 0.95rem;
   padding: 0.4rem 0;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  border-bottom: 1px solid rgba(37, 99, 235, 0.08);
 }
 
 .packageFeatures li::before {
@@ -181,20 +181,20 @@
 }
 
 .ctaSection {
-  background-color: var(--primary);
-  color: #fff;
+  background: radial-gradient(circle at center, #e8f0fe 0%, var(--primary) 100%);
+  color: var(--text-main);
   text-align: center;
 }
 
 .ctaTitle {
-  color: #fff;
+  color: var(--accent);
 }
 
 .ctaText {
   max-width: 600px;
   margin: 0 auto 2.5rem;
   font-size: 1.2rem;
-  color: rgba(255, 255, 255, 0.8);
+  color: var(--text-muted);
 }
 
 .backLink {
