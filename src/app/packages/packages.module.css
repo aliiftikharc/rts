@@ -1,0 +1,263 @@
+.pageHero {
+  padding-top: 150px;
+  background-color: var(--primary);
+  color: #fff;
+  padding-bottom: 4rem;
+  text-align: center;
+}
+
+.pageHeroTitle {
+  color: #fff;
+}
+
+.pageHeroText {
+  max-width: 600px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.divider {
+  height: 1px;
+  background-color: var(--secondary);
+  width: 100%;
+}
+
+.sectionAlt {
+  background-color: var(--primary-light);
+}
+
+.categoriesGrid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2.5rem;
+}
+
+.categoryCard {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 1px solid var(--secondary);
+  width: calc(50% - 1.25rem);
+  min-width: 300px;
+  max-width: 500px;
+  height: 420px;
+  text-decoration: none;
+  transition: transform 0.4s var(--ease-custom), box-shadow 0.4s var(--ease-custom);
+}
+
+.categoryCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.categoryImage {
+  object-fit: cover;
+  filter: brightness(0.7);
+  transition: transform 1.2s cubic-bezier(0.25, 1, 0.5, 1), filter 0.4s ease;
+}
+
+.categoryCard:hover .categoryImage {
+  transform: scale(1.05);
+  filter: brightness(0.85);
+}
+
+.categoryOverlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  padding: 2.5rem 2rem;
+  background: linear-gradient(to top, rgba(10, 10, 10, 0.95) 0%, transparent 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.categoryLocation {
+  color: var(--secondary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+}
+
+.categoryTitle {
+  color: #fff;
+  font-size: 1.8rem;
+  font-family: var(--font-serif);
+  margin: 0;
+}
+
+.categoryDesc {
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.95rem;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.categoryCta {
+  color: var(--secondary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-top: 0.5rem;
+}
+
+.packagesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2.5rem;
+  align-items: stretch;
+}
+
+.packageCard {
+  padding: 3rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+
+.packageIcon {
+  width: 80px;
+  height: 80px;
+  border-radius: 20px;
+  background: rgba(37, 99, 235, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  color: var(--secondary);
+}
+
+.packageTitle {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: var(--accent);
+}
+
+.packageDuration {
+  color: var(--secondary);
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 1rem;
+}
+
+.packageDesc {
+  font-size: 1rem;
+  margin-bottom: 1.5rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.packageFeatures {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+  width: 100%;
+  text-align: left;
+  flex: 1;
+}
+
+.packageCta {
+  margin-top: auto;
+}
+
+.packageFeatures li {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+  padding: 0.4rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.packageFeatures li::before {
+  content: '✦';
+  color: var(--secondary);
+  margin-right: 0.75rem;
+  font-size: 0.7rem;
+}
+
+.ctaSection {
+  background-color: var(--primary);
+  color: #fff;
+  text-align: center;
+}
+
+.ctaTitle {
+  color: #fff;
+}
+
+.ctaText {
+  max-width: 600px;
+  margin: 0 auto 2.5rem;
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--secondary);
+  font-size: 0.9rem;
+  letter-spacing: 0.05em;
+  margin-bottom: 2rem;
+  transition: opacity 0.3s ease;
+}
+
+.backLink:hover {
+  opacity: 0.8;
+}
+
+@media (max-width: 1024px) {
+  .packagesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .packagesGrid {
+    grid-template-columns: 1fr;
+  }
+  .pageHero {
+    padding-top: 120px;
+    padding-bottom: 3rem;
+  }
+
+  .pageHeroText {
+    font-size: 1rem;
+    padding: 0 0.5rem;
+  }
+
+  .categoryCard {
+    width: 100%;
+    max-width: none;
+    height: 360px;
+  }
+
+  .categoryTitle {
+    font-size: 1.5rem;
+  }
+
+  .categoryOverlay {
+    padding: 2rem 1.5rem;
+  }
+
+  .packageCard {
+    padding: 2.5rem 1.5rem;
+  }
+
+  .ctaText {
+    font-size: 1rem;
+    padding: 0 0.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .categoryCard {
+    height: 320px;
+  }
+}

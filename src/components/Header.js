@@ -79,6 +79,11 @@ export default function Header() {
               </Link>
             </li>
             <li>
+              <Link href="/packages" className={`${styles.link} ${pathname.startsWith('/packages') ? styles.active : ''}`}>
+                Packages
+              </Link>
+            </li>
+            <li>
               <Link href="/contact" className={`btn btn-primary ${styles.contactBtn}`}>
                 Contact Us
               </Link>
@@ -101,6 +106,11 @@ export default function Header() {
               <li>
                 <Link href="/services" className={`${styles.mobileLink} ${pathname === '/services' ? styles.active : ''}`}>
                   Services
+                </Link>
+              </li>
+              <li>
+                <Link href="/packages" className={`${styles.mobileLink} ${pathname.startsWith('/packages') ? styles.active : ''}`}>
+                  Packages
                 </Link>
               </li>
               <li>
